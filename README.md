@@ -1,6 +1,8 @@
 # The Quiet Till
 
 [![make.fun](https://make.fun/badge/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4.svg)](https://make.fun/contests/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4)
+![rank](https://make.fun/badge/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4/xtractea/ribbonco-1226b/rank.svg)
+![reward](https://make.fun/badge/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4/xtractea/ribbonco-1226b/reward.svg)
 
 Repo: `xtractea/ribbonco-1226b`
 
